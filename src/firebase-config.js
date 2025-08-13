@@ -7,12 +7,12 @@ import { getFirestore } from "firebase/firestore";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "AIzaSyBdsgUyHbgbsTObfluujsDYVdP9vdB16jg",
-    authDomain: "real-time-editor-8a45b.firebaseapp.com",
-    projectId: "real-time-editor-8a45b",
-    storageBucket: "real-time-editor-8a45b.firebasestorage.app",
-    messagingSenderId: "12974140723",
-    appId: "1:12974140723:web:2f560af9654040f790e246"
+    apiKey: "ADD NECESSARY INFO",
+    authDomain: "ADD NECESSARY INFO",
+    projectId: "ADD NECESSARY INFO",
+    storageBucket: "ADD NECESSARY INFO",
+    messagingSenderId: "ADD NECESSARY INFO",
+    appId: "ADD NECESSARY INFO"
 };
 
 // Initialize Firebase
